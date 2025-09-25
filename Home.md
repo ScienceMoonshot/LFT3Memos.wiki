@@ -1,1 +1,1 @@
-Welcome to the LFT3 Memo Series wiki!
+Welcome to the LFT3 Memo Series
